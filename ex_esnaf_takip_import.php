@@ -1,6 +1,7 @@
 <?php
 	include 'genel/header.php' ;
 	require 'genel/status.php';
+  require 'genel/status.php';
 	require 'inc/_global/config.php'; 
 	require 'inc/get_started/landing/config.php';
 	require 'inc/_global/views/head_start.php'; 
